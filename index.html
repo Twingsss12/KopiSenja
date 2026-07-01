@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Senja - Warung Kopi & Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="4.png">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Kopi<span>Senja</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Awali Harimu dengan<br>Secangkir Cerita</h1>
+            <p>Dibuat dengan biji kopi pilihan lokal berkualitas tinggi dan dipanggang dengan penuh rasa cinta.</p>
+            <a href="#menu" class="btn-hero">Lihat Menu Kami</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">Menu Utama Kami</h2>
+        
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=80" alt="Kopi Susu Gula Aren">
+                <div class="menu-info">
+                    <h3>Kopi Susu Senja</h3>
+                    <p class="deskripsi">Espresso base dengan susu segar dan sirup gula aren murni.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 18.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Kopi Susu Senja', 18000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=80" alt="Kopi Susu Gula Aren">
+                <div class="menu-info">
+                    <h3>Kopi Susu Senja</h3>
+                    <p class="deskripsi">Espresso base dengan susu segar dan sirup gula aren murni.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 18.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Kopi Susu Senja', 18000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=80" alt="Kopi Susu Gula Aren">
+                <div class="menu-info">
+                    <h3>Kopi Susu Senja</h3>
+                    <p class="deskripsi">Espresso base dengan susu segar dan sirup gula aren murni.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 18.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Kopi Susu Senja', 18000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=80" alt="Kopi Susu Gula Aren">
+                <div class="menu-info">
+                    <h3>Kopi Susu Senja</h3>
+                    <p class="deskripsi">Espresso base dengan susu segar dan sirup gula aren murni.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 18.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Kopi Susu Senja', 18000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=80" alt="Kopi Susu Gula Aren">
+                <div class="menu-info">
+                    <h3>Kopi Susu Senja</h3>
+                    <p class="deskripsi">Espresso base dengan susu segar dan sirup gula aren murni.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 18.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Kopi Susu Senja', 18000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=80" alt="Kopi Susu Gula Aren">
+                <div class="menu-info">
+                    <h3>Kopi Susu Senja</h3>
+                    <p class="deskripsi">Espresso base dengan susu segar dan sirup gula aren murni.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 18.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Kopi Susu Senja', 18000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=80" alt="Americano Hot">
+                <div class="menu-info">
+                    <h3>Americano (Ice/Hot)</h3>
+                    <p class="deskripsi">Double shot espresso dengan air murni, cocok untuk pecinta kopi hitam.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 15.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Americano', 15000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=500&q=80" alt="Matcha Latte">
+                <div class="menu-info">
+                    <h3>Matcha Latte</h3>
+                    <p class="deskripsi">Bubuk matcha Jepang premium berpadu dengan gurihnya susu segar.</p>
+                    <div class="menu-footer">
+                        <span class="harga">Rp 22.000</span>
+                        <button class="btn-beli" onclick="tambahKeKeranjang('Matcha Latte', 22000)">+ Tambah</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Detail Pesanan</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        
+        <div id="cart-items" class="cart-items-container">
+            <p class="empty-text">Keranjang masih kosong.</p>
+        </div>
+    
+  
+    
+        <div class="cart-footer">
+            <div class="total-harga">
+                <span>Total:</span>
+                <span id="cart-total">Rp 0</span>
+            </div>
+           <a href="payment.html"> <button class="btn-checkout" onclick="prosesCheckout()">Proses Pembayaran</button></a>
+        </div>
+    </div>
+    
+    <div id="paymentModal" class="payment-modal">
+        <div class="modal-pay-content">
+            <span class="close-modal" onclick="tutupModalPayment()">&times;</span>
+            <h3 id="pay-title">Instruksi Pembayaran</h3>
+            <p class="pay-amount">Total Tagihan: <strong id="pay-total-modal">Rp 0</strong></p>
+            
+            <div id="pay-instruction-details"></div>
+    
+            <button class="btn-konfirmasi" onclick="konfirmasiPembayaranWhatsApp()">Saya Sudah Bayar (Konfirmasi WA)</button>
+        </div>
+    </div>
+
+    <section id="tentang" class="about-section">
+        <div class="about-container">
+            
+            <div class="about-gallery" id="interactive-gallery">
+                <div class="image-wrapper main-img">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=600&q=80" alt="Proses Brewing Kopi">
+                </div>
+                <div class="image-wrapper sub-img">
+                    <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=400&q=80" alt="Biji Kopi Pilihan">
+                </div>
+                <div class="badge-estetik">
+                    <h4>Est.</h4>
+                    <h2>2022</h2>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="sub-title">Filosofi & Cerita Kami</span>
+                <h2 class="main-heading">Menyeduh Kehangatan di Kala Senja Berganti</h2>
+                
+                <p class="paragraph-lead">
+                    Kopi Senja bukan sekadar kedai kopi biasa. Kami adalah ruang di mana rasa, cerita, dan ketenangan melebur menjadi satu cangkir kebahagiaan.
+                </p>
+                
+                <p class="paragraph-body">
+                    Berawal dari kecintaan mendalam terhadap biji kopi nusantara, kami menjelajahi pelosok negeri untuk bekerja sama langsung dengan para petani lokal. Kami memastikan setiap ceri kopi dipetik merah secara manual, dipanggang dengan profil presisi, dan disajikan segar untuk mempertahankan cita rasa asli tanah air.
+                </p>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <span class="feature-icon">🌱</span>
+                        <div class="feature-text">
+                            <h3>100% Biji Kopi Lokal</h3>
+                            <p>Didatangkan langsung dari perkebunan terbaik di Indonesia secara berkelanjutan.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔥</span>
+                        <div class="feature-text">
+                            <h3>Pemanggangan Presisi</h3>
+                            <p>Diproses oleh artisan roaster berpengalaman untuk mengeluarkan karakter rasa terbaik.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🤝</span>
+                        <div class="feature-text">
+                            <h3>Ruang Kolaborasi</h3>
+                            <p>Tempat yang dirancang nyaman untuk bekerja, bertukar ide, atau sekadar melepas penat.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 Abid Bima Fadhilah | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

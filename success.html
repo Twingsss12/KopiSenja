@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran Berhasil - Kopi Senja</title>
+    <link rel="stylesheet" href="success.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="success-card-container">
+        <div class="success-animation">
+            <div class="checkmark-circle">
+                <div class="background"></div>
+                <div class="checkmark draw"></div>
+            </div>
+        </div>
+
+        <h1 class="success-title">Pembayaran Sukses!</h1>
+        <p class="success-subtitle">Terima kasih, pesanan Anda telah diterima dan sedang diproses oleh barista kami.</p>
+
+        <div class="transaction-details-box">
+            <div class="detail-row">
+                <span>ID Transaksi</span>
+                <span id="tx-id" class="highlight">KS-9824102</span>
+            </div>
+            <div class="detail-row">
+                <span>Waktu Pembayaran</span>
+                <span id="tx-time">01 Juli 2026, 14:35 WIB</span>
+            </div>
+            <div class="detail-row">
+                <span>Metode Pembayaran</span>
+                <span id="tx-method">QRIS / E-Wallet</span>
+            </div>
+            <hr class="details-divider">
+            <div class="detail-row total-row">
+                <span>Total Dibayar</span>
+                <span id="tx-total">Rp 60.000</span>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="index.html" class="btn-back-home">Kembali ke Beranda</a>
+        </div>
+
+        <p class="auto-redirect-text">
+            Anda akan diarahkan kembali otomatis dalam <span id="countdown-timer">10</span> detik.
+        </p>
+    </div>
+
+    <script src="success.js"></script>
+</body>
+</html>

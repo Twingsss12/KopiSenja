@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proses Pembayaran - Kopi Senja</title>
+    <link rel="stylesheet" href="payment.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="payment-page-container">
+        <div class="main-checkout-block">
+            <h2 class="block-title">Informasi Pembayaran</h2>
+            
+            <form id="mainPaymentForm" onsubmit="eksekusiPembayaran(event)">
+                <div class="form-section">
+                    <h3>1. Data Pelanggan</h3>
+                    <div class="input-grid">
+                        <div class="form-control">
+                            <label>Nama Lengkap</label>
+                            <input type="text" id="pay-nama" placeholder="Contoh: Andi Wijaya" required>
+                        </div>
+                        <div class="form-control">
+                            <label>Nomor WhatsApp</label>
+                            <input type="tel" id="pay-wa" placeholder="Contoh: 08123456xxx" required>
+                        </div>
+                    </div>
+                    <div class="form-control" style="margin-top: 15px;">
+                        <label>Nomor Meja / Alamat Pengiriman</label>
+                        <input type="text" id="pay-detail-lokasi" placeholder="Contoh: Meja 05 / Jl. Anggrek No. 12" required>
+                    </div>
+                </div>
+
+                <div class="form-section" style="margin-top: 30px;">
+                    <h3>2. Pilih Metode Pembayaran</h3>
+                    <div class="payment-options-grid">
+                        
+                        <label class="pay-option-card">
+                            <input type="radio" name="gateway" value="qris" checked onchange="pilihMetode('qris')">
+                            <div class="option-content">
+                                <span class="pay-icon">📱</span>
+                                <div class="option-text">
+                                    <span class="pay-name">QRIS / E-Wallet</span>
+                                    <span class="pay-desc">Ovo, GoPay, Dana, LinkAja</span>
+                                </div>
+                            </div>
+                        </label>
+
+                        <label class="pay-option-card">
+                            <input type="radio" name="gateway" value="va" onchange="pilihMetode('va')">
+                            <div class="option-content">
+                                <span class="pay-icon">🏦</span>
+                                <div class="option-text">
+                                    <span class="pay-name">Virtual Account</span>
+                                    <span class="pay-desc">BCA, Mandiri, BNI Otomatis</span>
+                                </div>
+                            </div>
+                        </label>
+
+                        <label class="pay-option-card">
+                            <input type="radio" name="gateway" value="cash" onchange="pilihMetode('cash')">
+                            <div class="option-content">
+                                <span class="pay-icon">💵</span>
+                                <div class="option-text">
+                                    <span class="pay-name">Bayar di Kasir</span>
+                                    <span class="pay-desc">Bayar tunai langsung secara manual</span>
+                                </div>
+                            </div>
+                        </label>
+
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-pay-submit">Bayar Sekarang</button>
+            </form>
+        </div>
+
+        <div class="summary-checkout-block">
+            <h3 class="summary-title">Ringkasan Pesanan</h3>
+            <div id="summary-items-list" class="summary-items">
+                </div>
+            
+            <div class="pricing-calculation">
+                <div class="price-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal-val">Rp 0</span>
+                </div>
+                <div class="price-row">
+                    <span>Biaya Layanan</span>
+                    <span>Rp 2.000</span>
+                </div>
+                <hr class="summary-divider">
+                <div class="price-row total-row">
+                    <span>Total Pembayaran</span>
+                    <span id="total-val">Rp 0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="processingOverlay" class="processing-overlay">
+        <div class="processing-card" id="processing-box">
+            <div class="spinner"></div>
+            <h3>Menghubungkan ke Gateway...</h3>
+            <p>Mohon jangan menutup halaman ini.</p>
+        </div>
+
+        <div class="instruction-card" id="instruction-box" style="display: none;">
+            <h2 id="ins-title">Instruksi Pembayaran</h2>
+            <div class="ins-amount-box">
+                <span>Total Tagihan</span>
+                <h3 id="ins-total">Rp 0</h3>
+            </div>
+            <div id="ins-dynamic-content"></div>
+            <a href="success.html"><button class="btn-finish-confirm" onclick="selesaikanKeWhatsApp()">Saya Sudah Bayar (Konfirmasi)</button></a>
+        </div>
+    </div>
+
+    <script src="payment.js"></script>
+</body>
+</html>
